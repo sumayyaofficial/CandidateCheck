@@ -28,7 +28,7 @@ Use Python 3.10 or later. The application uses the Python standard library and r
 
 ### Browser mode
 
-Extract the project archive and open Terminal in the directory containing the `CandidateCheck` folder. Run the following commands.
+Download the project and open Terminal in the directory containing the `CandidateCheck` folder. Run the following commands.
 
 ```bash
 cd CandidateCheck
